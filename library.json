@@ -1,0 +1,9 @@
+{
+  "name": "ASR_RTOS",
+  "version": "0.1.0",
+  "build": {
+    "includeDir": ".",
+    "srcDir": "src",
+    "flags": ["-Isrc"]
+  }
+}
