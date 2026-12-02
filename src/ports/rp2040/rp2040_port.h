@@ -180,8 +180,8 @@ HARDWARE fill_hardware_info(uint32_t cpuid, const char* BOARD_NAME_str, const ch
 // Serial UART ////////////////////////////////////////////////////////////////////////////////////
 ///////////////////////////////////////////////////////////////////////////////////////////////////
 #define USB_UART0 0
-#define USB_UART1 0
-#define USB_UART2 0
+#define USB_UART1 1
+#define USB_UART2 2
 #define HARDWARE_UART1 3
 #define HARDWARE_UART2 4
 #define HARDWARE_UART3 HARDWARE_UART1
